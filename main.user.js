@@ -4,7 +4,7 @@
 // @version      1.0.5
 // @description  去除纽约时报的订阅提示并显示更多内容（不一定能完全显示）
 // @author       鬼影233
-// @license      MIT
+// @license      MITNC-1.0
 // @match        https://*.nytimes.com/*
 // @exclude      https://*.nytimes.com/
 // @exclude      https://*.nytimes.com/international/
